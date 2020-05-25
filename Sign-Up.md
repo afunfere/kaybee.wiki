@@ -4,9 +4,10 @@
 * Email
 * Password
 * Confirm Password
+* Terms & Conditions
 
 # Additional Features
 ### Social Media Sign Up
 * Facebook
 * Twitter
-* Github
+* GitHub
